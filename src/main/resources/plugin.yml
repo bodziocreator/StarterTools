@@ -1,0 +1,32 @@
+name: StarterTools
+version: '1.0'
+main: pl.majkel.starterTools.Main
+api-version: '1.21'
+authors: [ BzpMajkel ]
+description: Podstawowy Plugin
+
+commands:
+  ping:
+    description: Komenda pokazujaca ping gracza
+    usage: /ping
+
+  heal:
+    description: Komenda Leczy Gracza
+    usage: /heal
+    permission: startertools.heal
+    permission-message: §cNie masz permisji do tej komendy!
+
+  feed:
+    description: Komenda najada Gracza
+    usage: /feed
+    permission: startertools.feed
+    permission-message: §cNie masz permisji do tej komendy!
+
+permissions:
+  startertools.heal:
+    description: Pozwala uzyc komendy /heal
+    default: op
+
+  startertools.feed:
+    description: Pozwala uzyc komendy /feed
+    default: op

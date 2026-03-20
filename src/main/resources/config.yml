@@ -1,0 +1,16 @@
+join-message: "&8&l「 &a&l+ &8&l」 &f&l{PLAYER} &7zawitał do nas!"
+ping:
+  good-max: 20
+  colors:
+    good: "&a"
+    bad: "&c"
+  message: "&6Twoj &rping: {color}{ping}"
+
+heal:
+  message: "&a&l» &rZostales &6wyleczony &ro &a{healedHP}!"
+
+feed:
+  message: "&a&l» &rZostales &6nakarmiony&r!"
+
+messages:
+  no-permission: "&cNie masz permisji do tej komendy!"
